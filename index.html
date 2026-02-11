@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flora Wang - Staff Product Manager Resume</title>
+  <meta name="description" content="Staff Product Manager specializing in GenAI, Analytics Platforms, and Personalization at Walmart">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --background: #fafafa;
+      --foreground: #171717;
+      --card: #ffffff;
+      --card-foreground: #171717;
+      --primary: #3b3b66;
+      --primary-foreground: #fafafa;
+      --secondary: #f0f0f5;
+      --secondary-foreground: #3b3b66;
+      --muted: #f5f5f7;
+      --muted-foreground: #6b6b8a;
+      --border: #e5e5ea;
+      --radius: 0.5rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #1a1a2e;
+        --foreground: #f0f0f5;
+        --card: #232344;
+        --card-foreground: #f0f0f5;
+        --primary: #9090c0;
+        --primary-foreground: #1a1a2e;
+        --secondary: #2a2a4a;
+        --secondary-foreground: #f0f0f5;
+        --muted: #2a2a4a;
+        --muted-foreground: #8888aa;
+        --border: #2a2a4a;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--background);
+      color: var(--foreground);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    main {
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* Header */
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.75rem;
+      color: var(--foreground);
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      color: var(--muted-foreground);
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .contact-item svg {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-title {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted-foreground);
+      margin-bottom: 1rem;
+    }
+
+    /* Skills/Badges */
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .badge {
+      background-color: var(--secondary);
+      color: var(--secondary-foreground);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    /* Experience */
+    .experience-section {
+      margin-bottom: 3rem;
+    }
+
+    .job {
+      margin-bottom: 2.5rem;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .job h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--foreground);
+    }
+
+    .job-title {
+      font-size: 1.125rem;
+      font-weight: 500;
+      color: var(--foreground);
+    }
+
+    .job-subtitle {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    .job-date {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    .job-date svg {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    .job-description {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+      margin-bottom: 1rem;
+      line-height: 1.7;
+    }
+
+    .category {
+      margin-bottom: 1.5rem;
+    }
+
+    .category h4 {
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: var(--foreground);
+    }
+
+    .bullet-list {
+      list-style: none;
+    }
+
+    .bullet-list li {
+      display: flex;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      line-height: 1.7;
+      margin-bottom: 0.5rem;
+      color: var(--foreground);
+    }
+
+    .bullet {
+      width: 0.375rem;
+      height: 0.375rem;
+      border-radius: 50%;
+      background-color: var(--primary);
+      flex-shrink: 0;
+      margin-top: 0.5rem;
+    }
+
+    /* Earlier roles */
+    .earlier-roles {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+
+    .role-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+    }
+
+    .role-item h3 {
+      font-weight: 700;
+      color: var(--foreground);
+      font-size: 1rem;
+    }
+
+    .role-item p {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    .role-item span {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    /* Two column grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .edu-item,
+    .cert-item {
+      margin-bottom: 0.75rem;
+    }
+
+    .edu-item p:first-child,
+    .cert-item p:first-child {
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .edu-item p:last-child {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    .cert-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .cert-item svg {
+      width: 1rem;
+      height: 1rem;
+      color: var(--primary);
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+    }
+
+    .cert-item .cert-text p:first-child {
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .cert-item .cert-text p:last-child {
+      font-size: 0.875rem;
+      color: var(--muted-foreground);
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      h1 {
+        font-size: 2rem;
+      }
+      
+      .subtitle {
+        font-size: 1rem;
+      }
+      
+      .container {
+        padding: 1.5rem 1rem;
+      }
+      
+      .job-header {
+        flex-direction: column;
+      }
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        background: white;
+        color: black;
+      }
+      
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <h1>Flora Wang</h1>
+        <p class="subtitle">Staff Product Manager | AI, Platforms & Personalization</p>
+        
+        <div class="contact-info">
+          <div class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+            <span>Bentonville, AR</span>
+          </div>
+          <div class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            <span>949-690-6056</span>
+          </div>
+          <div class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+            </svg>
+            <span>flora.wang@walmart.com</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Skills Section -->
+      <section>
+        <h2 class="section-title">Core Competencies</h2>
+        <div class="badges">
+          <span class="badge">GenAI Product Strategy</span>
+          <span class="badge">Product Vision & Roadmapping</span>
+          <span class="badge">Analytics & Data Platforms</span>
+          <span class="badge">Personalization</span>
+          <span class="badge">eCommerce</span>
+          <span class="badge">Cross-Functional Leadership</span>
+          <span class="badge">SDLC (Agile/Scrum)</span>
+          <span class="badge">Customer Experience</span>
+          <span class="badge">Data-Driven Decision Making</span>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="experience-section">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <!-- Walmart - GenAI Role -->
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <h3>Walmart</h3>
+              <p class="job-title">Staff Product Manager, Product Technology</p>
+              <p class="job-subtitle">GenAI Product: FirstDraft</p>
+            </div>
+            <div class="job-date">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span>2020 – Present</span>
+            </div>
+          </div>
+
+          <p class="job-description">
+            FirstDraft is Walmart's GenAI-powered content creation platform that unifies research and writing into one workspace, with real-time insight access and on-brand content generation.
+          </p>
+
+          <div class="category">
+            <h4>Product Features & Delivery</h4>
+            <ul class="bullet-list">
+              <li>
+                <span class="bullet"></span>
+                <span>Delivered the FirstDraft MVP, launching seven on-brand templates (Briefing Document, WINs/Email, Speech, Press Release, Social Post, Blog, Media Pitch) plus Highlight-to-Edit and Claims Integration for ESG-approved statements</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Led FirstDraft's transformation from a template-based generator to an agentic chat assistant integrated with InsightsLab, offering unified research + content creation</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Shipped large-scale capabilities including Agentic Chat, InsightsLab Integration, Workspace, Editing Toolbar, and the Executive Voice Prototype</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Led the December relaunch following a Q3 no-go decision by addressing blockers in UX, internet search, agent routing, and platform stability</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Defined the Q4 roadmap, making tradeoff calls across differentiation, speed, dependencies, and technical debt</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="category">
+            <h4>Analytics & Data Enablement</h4>
+            <ul class="bullet-list">
+              <li>
+                <span class="bullet"></span>
+                <span>Defined the DataHub vision, metrics, and roadmap, establishing unified analytics across all Corporate Affairs products</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Built 0→1 analytics dashboards for InsightsLab and FirstDraft (adoption, usage, AI output quality)</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Leveraged text-to-SQL to self-serve insights, reducing dependency on engineering and speeding decision cycles</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Identified that 50%+ of user drop-off occurs pre-content-generation, influencing roadmap decisions to improve early-stage UX</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="category">
+            <h4>Product Marketing & Operations</h4>
+            <ul class="bullet-list">
+              <li>
+                <span class="bullet"></span>
+                <span>Authored release notes, launch announcements, and training materials for every release to drive adoption</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Published ongoing FirstDraft Product Newsletters to inform stakeholders of updates and best practices</span>
+              </li>
+              <li>
+                <span class="bullet"></span>
+                <span>Established post-launch feedback + analytics systems to measure adoption and guide feature optimization</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Walmart - International Role -->
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <h3>Walmart</h3>
+              <p class="job-title">Staff Product Manager, Digital Experience</p>
+              <p class="job-subtitle">International eCommerce & Personalization</p>
+            </div>
+            <div class="job-date">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span>2021 – Present</span>
+            </div>
+          </div>
+
+          <ul class="bullet-list">
+            <li>
+              <span class="bullet"></span>
+              <span>Owned product vision and roadmap for international eCommerce using Walmart's Glass and Commerce Platforms, incorporating localization for Canada and Mexico</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>Managed personalization-powered customer-facing features representing 25% of cart share</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>Launched Personalized Badges to drive GMV in Canada and PAC Recommendations (Post-Add-to-Cart), increasing AOV/GMV via targeted personalization</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>Partnered with Data Science to build a GenAI conversational shopping prototype and led a new AI-driven analytics platform initiative, accelerating insight generation 10×</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Walmart - Data Engineering Role -->
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <h3>Walmart</h3>
+              <p class="job-title">Staff Product Manager, Data Engineering & Analytics</p>
+            </div>
+            <div class="job-date">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span>2020 – 2021</span>
+            </div>
+          </div>
+
+          <ul class="bullet-list">
+            <li>
+              <span class="bullet"></span>
+              <span>Managed Unified Customer View (UCV), stitching customer data across store, app, eCommerce, customer service, and social touchpoints into a single identity profile</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>Built with Data Science an eCommerce Total Loss Prevention product for item/order/customer/store-level fraud detection</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>Developed a data portal supporting catalog, discovery, lineage, and governance</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- iHerb -->
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <h3>iHerb</h3>
+              <p class="job-title">Product Manager, Shopping Cart</p>
+            </div>
+            <div class="job-date">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span>2018 – 2020</span>
+            </div>
+          </div>
+
+          <ul class="bullet-list">
+            <li>
+              <span class="bullet"></span>
+              <span>Managed global shopping cart experience across 150+ countries and 13 languages, supporting $2B+ annual transactions</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>Improved cart CTR from 28% → 34% (+21%) and reduced global CS contacts by 30% through improved promotion messaging</span>
+            </li>
+            <li>
+              <span class="bullet"></span>
+              <span>As Associate PM, owned UGC systems (Reviews, Votes, Q&A), processing 6M+ reviews and 15k new reviews/day with AI moderation integration</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Earlier Roles -->
+        <div class="earlier-roles">
+          <div class="role-item">
+            <div>
+              <h3>World Poker Tour</h3>
+              <p>Product Owner</p>
+            </div>
+            <span>2016 – 2018</span>
+          </div>
+
+          <div class="role-item">
+            <div>
+              <h3>Philips Industries</h3>
+              <p>Product Manager (Automotive)</p>
+            </div>
+            <span>2012 – 2014</span>
+          </div>
+
+          <div class="role-item">
+            <div>
+              <h3>IMI plc</h3>
+              <p>Project Manager / Management Trainee</p>
+            </div>
+            <span>2004 – 2012</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Certifications -->
+      <div class="two-col">
+        <section>
+          <h2 class="section-title">Education</h2>
+          <div class="edu-item">
+            <p>B.S., Information Systems Management</p>
+            <p>University of International Business & Economics (China)</p>
+          </div>
+          <div class="edu-item">
+            <p>Diploma, Business Administration</p>
+            <p>University of Leicester (UK)</p>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Certifications</h2>
+          <div class="cert-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+            </svg>
+            <div class="cert-text">
+              <p>CSPO</p>
+              <p>Certified Scrum Product Owner</p>
+            </div>
+          </div>
+          <div class="cert-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+            </svg>
+            <div class="cert-text">
+              <p>PMP</p>
+              <p>Project Management Professional</p>
+            </div>
+          </div>
+          <div class="cert-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+            </svg>
+            <div class="cert-text">
+              <p>PCSA</p>
+              <p>Certified Pega System Architect</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
